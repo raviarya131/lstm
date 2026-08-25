@@ -1,4 +1,4 @@
-Macroeconomics II Group Project - 2025-26 (ODD) 
+Financial Risk Eco(723) Group Project - 2025-26 (Even) 
 
 Group Members - 
 1. Mitin Jangid
